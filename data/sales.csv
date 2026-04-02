@@ -1,0 +1,11 @@
+product,quantity,price,sales
+Widget A,5,45.00,225.00
+Gadget B,3,150.00,450.00
+Tool C,10,22.50,225.00
+Device D,2,300.00,600.00
+Widget A,7,45.00,315.00
+Gadget B,1,150.00,150.00
+Tool C,4,22.50,90.00
+Component E,20,15.00,300.00
+Device D,1,300.00,300.00
+Widget A,2,45.00,90.00
